@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: dvpwa
+  description: Seeded component for asset inventory testing
+  annotations:
+    github.com/project-slug: TestMote/dvpwa
+  tags:
+    - pip
+    - tier-3
+spec:
+  type: service
+  lifecycle: experimental
+  owner: data
+  system: testmote-platform
